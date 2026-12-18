@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://vercel.app👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Mobile%20Developer%20%7C%20Based%20in%20Indonesia%20🇮🇩&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://vercel.app👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Mobile%20Developer%20%7C%20Indonesia%20🇮🇩&descAlignY=58&descSize=16" width="100%" />
 </div>
 
 <!-- BADGES SOSIAL & STATUS -->
@@ -25,28 +25,28 @@
 <div align="center">
 
 #### **Frontend & Web**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![Next.js](https://shields.io)
-![Tailwind CSS](https://shields.io)
+<img src="https://shields.io" alt="HTML5" />
+<img src="https://shields.io" alt="CSS3" />
+<img src="https://shields.io" alt="JavaScript" />
+<img src="https://shields.io" alt="TypeScript" />
+<img src="https://shields.io" alt="React" />
+<img src="https://shields.io" alt="Next.js" />
+<img src="https://shields.io" alt="Tailwind CSS" />
 
 #### **Mobile Development**
-![Flutter](https://shields.io)
-![Dart](https://shields.io)
+<img src="https://shields.io" alt="Flutter" />
+<img src="https://shields.io" alt="Dart" />
 
 #### **Backend & Database**
-![Node.js](https://shields.io)
-![PHP](https://shields.io)
-![Laravel](https://shields.io)
-![MySQL](https://shields.io)
+<img src="https://shields.io" alt="Node.js" />
+<img src="https://shields.io" alt="PHP" />
+<img src="https://shields.io" alt="Laravel" />
+<img src="https://shields.io" alt="MySQL" />
 
 #### **Tools & Deployment**
-![Git](https://shields.io)
-![VS Code](https://shields.io)
-![Vercel](https://shields.io)
+<img src="https://shields.io" alt="Git" />
+<img src="https://shields.io" alt="VS Code" />
+<img src="https://shields.io" alt="Vercel" />
 
 </div>
 
