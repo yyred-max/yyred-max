@@ -5,7 +5,7 @@
 
 <!-- BADGES SOSIAL & STATUS -->
 <div align="center">
-  <a href="https://github.com/yyred-max">
+  <a href="https://github.com">
     <img src="https://shields.io" alt="GitHub" />
   </a>
   <img src="https://komarev.com" alt="Profile Views" />
@@ -25,12 +25,12 @@
 <div align="center">
 
 #### **Frontend & Web**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
 ![React](https://shields.io)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Next.js](https://shields.io)
 ![Tailwind CSS](https://shields.io)
 
 #### **Mobile Development**
@@ -38,7 +38,7 @@
 ![Dart](https://shields.io)
 
 #### **Backend & Database**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Node.js](https://shields.io)
 ![PHP](https://shields.io)
 ![Laravel](https://shields.io)
 ![MySQL](https://shields.io)
@@ -58,15 +58,15 @@
   <table>
     <tr>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=yyred-max&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+        <img src="https://vercel.app" alt="GitHub Stats" />
       </td>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yyred-max&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+        <img src="https://vercel.app" alt="Most Used Languages" />
       </td>
     </tr>
   </table>
   <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yyred-max&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
 </div>
 
 ---
@@ -74,7 +74,7 @@
 ### 📈 Grafik Aktivitas Kontribusi
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yyred-max&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="100%" />
+  <img src="https://vercel.app" alt="Contribution Graph" width="100%" />
 </div>
 
 <!-- FOOTER BANNER -->
